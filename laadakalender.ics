@@ -3,1149 +3,6 @@ VERSION:2.0
 PRODID:https://github.com/teoreteetik/laadakalender-ics
 
 BEGIN:VEVENT
-UID:2026-11-01.Kääpa OTT
-DTSTART:20261101
-DTEND:20261102
-SUMMARY:Jõgeva: Kääpa OTT
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kaapa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-01.Antsla sügislaat
-DTSTART:20261101
-DTEND:20261102
-SUMMARY:Võru: Antsla sügislaat
-LOCATION:Võrumaa, Estonia
-URL:https://laadakalender.ee/antsla-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-04.Märjamaa õhtuturg
-DTSTART:20261104
-DTEND:20261105
-SUMMARY:Rapla: Märjamaa õhtuturg
-LOCATION:Raplamaa, Estonia
-URL:https://laadakalender.ee/marjamaa-ohtuturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-04.Järve Keskuse Ostubuumi laat
-DTSTART:20261104
-DTEND:20261105
-SUMMARY:Harju: Järve Keskuse Ostubuumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/ostubuumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-05.Mardilaat
-DTSTART:20261105
-DTEND:20261106
-SUMMARY:Harju: Mardilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mardilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-05.Auriga marditurg
-DTSTART:20261105
-DTEND:20261106
-SUMMARY:Saare: Auriga marditurg
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/marditurg-aurigas/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-05.Tabasalu Taluturg
-DTSTART:20261105
-DTEND:20261106
-SUMMARY:Harju: Tabasalu Taluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/tabasalu-taluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-05.Järve Keskuse Ostubuumi laat
-DTSTART:20261105
-DTEND:20261106
-SUMMARY:Harju: Järve Keskuse Ostubuumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/ostubuumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-05.Põltsamaa turutänava laadapäevad
-DTSTART:20261105
-DTEND:20261106
-SUMMARY:Põltsa: Põltsamaa turutänava laadapäevad
-LOCATION:Põltsamaa, Estonia
-URL:https://laadakalender.ee/poltsamaa-turutanava-laadapaevad/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Mardilaat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Harju: Mardilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mardilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Haapsalu sügislaat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Lääne: Haapsalu sügislaat
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/haapsalu-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Otepää OTT
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Valga: Otepää OTT
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/otepaa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Auriga marditurg
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Saare: Auriga marditurg
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/marditurg-aurigas/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Järve Keskuse Ostubuumi laat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Harju: Järve Keskuse Ostubuumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/ostubuumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Rõngu rahvamaja öölaat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Tartu: Rõngu rahvamaja öölaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/rongu-rahvamaja-oolaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Jõgeva novembrikuu laat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Jõgeva: Jõgeva novembrikuu laat
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/jogeva-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Oru OTT
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Lääne: Oru OTT
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/oru-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Ahtme sügislaat
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Ida-Viru: Ahtme sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/ahtme-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-06.Põltsamaa turutänava laadapäevad
-DTSTART:20261106
-DTEND:20261107
-SUMMARY:Põltsa: Põltsamaa turutänava laadapäevad
-LOCATION:Põltsamaa, Estonia
-URL:https://laadakalender.ee/poltsamaa-turutanava-laadapaevad/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Mardilaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Harju: Mardilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mardilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Haapsalu sügislaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Lääne: Haapsalu sügislaat
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/haapsalu-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Auriga marditurg
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Saare: Auriga marditurg
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/marditurg-aurigas/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Mustamäe keskuse terviselaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Harju: Mustamäe keskuse terviselaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mustamae-keskuse-terviselaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.UMA MEKK suurlaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Võru: UMA MEKK suurlaat
-LOCATION:Võrumaa, Estonia
-URL:https://laadakalender.ee/uma-mekk-suurlaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Kartulipäev
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Jõgeva: Kartulipäev
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kartulipaev/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Järve Keskuse Ostubuumi laat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Harju: Järve Keskuse Ostubuumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/ostubuumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Kuuse Tänava Kirbuturg
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Põlva: Kuuse Tänava Kirbuturg
-LOCATION:Põlvamaa, Estonia
-URL:https://laadakalender.ee/kuuse-tanava-kirbuturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Ahtme sügislaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Ida-Viru: Ahtme sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/ahtme-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Karksi-Nuia mardilaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Viljandi: Karksi-Nuia mardilaat
-LOCATION:Viljandimaa, Estonia
-URL:https://laadakalender.ee/karksi-nuia-mardilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Sibulatee purgipidu
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Tartu: Sibulatee purgipidu
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/sibulatee-purgipidu/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Valga sügislaat
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Valga: Valga sügislaat
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/valga-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-07.Animega Mess
-DTSTART:20261107
-DTEND:20261108
-SUMMARY:Harju: Animega Mess
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/animega-mess/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Laine Plaaditurg
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Harju: Laine Plaaditurg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/laine-plaaditurg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Mustamäe keskuse terviselaat
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Harju: Mustamäe keskuse terviselaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mustamae-keskuse-terviselaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Kääpa OTT
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Jõgeva: Kääpa OTT
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kaapa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Räpina Mardilaat
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Põlva: Räpina Mardilaat
-LOCATION:Põlvamaa, Estonia
-URL:https://laadakalender.ee/rapina-mardilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Järve Keskuse Ostubuumi laat
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Harju: Järve Keskuse Ostubuumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/ostubuumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-08.Kallaste novembrikuu laat
-DTSTART:20261108
-DTEND:20261109
-SUMMARY:Tartu: Kallaste novembrikuu laat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/kallaste-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-11.Pae Keskuse novembri laat
-DTSTART:20261111
-DTEND:20261112
-SUMMARY:Harju: Pae Keskuse novembri laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/pae-keskuse-novembri-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-11.Mustakivi keskuse laat
-DTSTART:20261111
-DTEND:20261112
-SUMMARY:Harju: Mustakivi keskuse laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mustakivi-keskuse-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-12.Tabasalu Taluturg
-DTSTART:20261112
-DTEND:20261113
-SUMMARY:Harju: Tabasalu Taluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/tabasalu-taluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-12.Pae Keskuse novembri laat
-DTSTART:20261112
-DTEND:20261113
-SUMMARY:Harju: Pae Keskuse novembri laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/pae-keskuse-novembri-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-12.Mustakivi keskuse laat
-DTSTART:20261112
-DTEND:20261113
-SUMMARY:Harju: Mustakivi keskuse laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/mustakivi-keskuse-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Kohtla-Järve sügislaat
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Ida-Viru: Kohtla-Järve sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/kohtla-jarve-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Otepää OTT
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Valga: Otepää OTT
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/otepaa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Lasnamäe Centrumi laat
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Harju: Lasnamäe Centrumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/lasnamae-centrumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Pärnu novembrikuu laat
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Pärnu: Pärnu novembrikuu laat
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/parnu-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Oru OTT
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Lääne: Oru OTT
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/oru-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Võru novembrikuu laat
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Võru: Võru novembrikuu laat
-LOCATION:Võrumaa, Estonia
-URL:https://laadakalender.ee/voru-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-13.Inglilaat
-DTSTART:20261113
-DTEND:20261114
-SUMMARY:Valga: Inglilaat
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/inglilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Tartu Sügislaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Tartu: Tartu Sügislaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/tartu-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Rapla sügislaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Rapla: Rapla sügislaat
-LOCATION:Raplamaa, Estonia
-URL:https://laadakalender.ee/rapla-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Festival Maitsev Eesti
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Harju: Festival Maitsev Eesti
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/festival-maitsev-eesti/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Abja-Paluoja novembrilaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Viljandi: Abja-Paluoja novembrilaat
-LOCATION:Viljandimaa, Estonia
-URL:https://laadakalender.ee/abja-paluoja-novembrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Loksa novembrilaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Harju: Loksa novembrilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/loksa-novembrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Lasnamäe Centrumi laat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Harju: Lasnamäe Centrumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/lasnamae-centrumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Nahtsipäeva laat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Võru: Nahtsipäeva laat
-LOCATION:Võrumaa, Estonia
-URL:https://laadakalender.ee/nahtsipaeva-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Pärnu novembrikuu laat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Pärnu: Pärnu novembrikuu laat
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/parnu-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Kohtla-Järve sügislaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Ida-Viru: Kohtla-Järve sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/kohtla-jarve-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Paide novembrilaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Järva: Paide novembrilaat
-LOCATION:Järvamaa, Estonia
-URL:https://laadakalender.ee/paide-novembrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Keila Keskuse Kingitustelaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Harju: Keila Keskuse Kingitustelaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/keila-keskuse-kingitustelaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Kadrina OTT
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Lääne-Viru: Kadrina OTT
-LOCATION:Lääne-Virumaa, Estonia
-URL:https://laadakalender.ee/kadrina-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.DISAINIturg - Pärnu Disaini Päev
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Pärnu: DISAINIturg - Pärnu Disaini Päev
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/disainiturg-parnu-disaini-paev/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Turba OTT
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Harju: Turba OTT
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/turba-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Muhu OTT
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Saare: Muhu OTT
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/muhu-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Nõo valla OTT
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Tartu: Nõo valla OTT
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/noo-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-14.Inglilaat
-DTSTART:20261114
-DTEND:20261115
-SUMMARY:Valga: Inglilaat
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/inglilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Kilingi-Nõmme laat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Pärnu: Kilingi-Nõmme laat
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/kilingi-nomme-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Festival Maitsev Eesti
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Harju: Festival Maitsev Eesti
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/festival-maitsev-eesti/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Kääpa OTT
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Jõgeva: Kääpa OTT
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kaapa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Lasnamäe Centrumi laat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Harju: Lasnamäe Centrumi laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/lasnamae-centrumi-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Perepäev ja laat "Päev koos isaga"
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Jõgeva: Perepäev ja laat "Päev koos isaga"
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/perepaev-ja-laat-paev-koos-isaga/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Kohtla-Järve sügislaat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Ida-Viru: Kohtla-Järve sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/kohtla-jarve-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Keila Keskuse Kingitustelaat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Harju: Keila Keskuse Kingitustelaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/keila-keskuse-kingitustelaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Kose novembrilaat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Harju: Kose novembrilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/kose-novembrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Kiviõli novembrilaat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Ida-Viru: Kiviõli novembrilaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/kivioli-novembrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-15.Audru Sügiskuulaat
-DTSTART:20261115
-DTEND:20261116
-SUMMARY:Pärnu: Audru Sügiskuulaat
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/audru-sugiskuulaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-18.Märjamaa õhtuturg
-DTSTART:20261118
-DTEND:20261119
-SUMMARY:Rapla: Märjamaa õhtuturg
-LOCATION:Raplamaa, Estonia
-URL:https://laadakalender.ee/marjamaa-ohtuturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-18.Pae Keskuse novembri laat
-DTSTART:20261118
-DTEND:20261119
-SUMMARY:Harju: Pae Keskuse novembri laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/pae-keskuse-novembri-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-19.Tabasalu Taluturg
-DTSTART:20261119
-DTEND:20261120
-SUMMARY:Harju: Tabasalu Taluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/tabasalu-taluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-19.Pae Keskuse novembri laat
-DTSTART:20261119
-DTEND:20261120
-SUMMARY:Harju: Pae Keskuse novembri laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/pae-keskuse-novembri-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-20.Otepää OTT
-DTSTART:20261120
-DTEND:20261121
-SUMMARY:Valga: Otepää OTT
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/otepaa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-20.Balta jõuluturg
-DTSTART:20261120
-DTEND:20261121
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-20.Narva Prisma sügislaat
-DTSTART:20261120
-DTEND:20261121
-SUMMARY:Ida-Viru: Narva Prisma sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/narva-prisma-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-20.Oru OTT
-DTSTART:20261120
-DTEND:20261121
-SUMMARY:Lääne: Oru OTT
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/oru-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Suur kadrilaat
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Lääne-Viru: Suur kadrilaat
-LOCATION:Lääne-Virumaa, Estonia
-URL:https://laadakalender.ee/suur-kadrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Elva kadrilaat
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Tartu: Elva kadrilaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/elva-kadrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Balta jõuluturg
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Narva Prisma sügislaat
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Ida-Viru: Narva Prisma sügislaat
-LOCATION:Ida-Virumaa, Estonia
-URL:https://laadakalender.ee/narva-prisma-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Küülikunäitus
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Tartu: Küülikunäitus
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/kuulikunaitus/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-21.Aruküla Waldorfkooli Kadrilaat
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Harju: Aruküla Waldorfkooli Kadrilaat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/arukula-vaba-waldorfkooli-kadrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Suur kadrilaat
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Lääne-Viru: Suur kadrilaat
-LOCATION:Lääne-Virumaa, Estonia
-URL:https://laadakalender.ee/suur-kadrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Balta jõuluturg
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Kääpa OTT
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Jõgeva: Kääpa OTT
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kaapa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Aakre madrilaat
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Tartu: Aakre madrilaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/aakre-madrilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Alavere jõululaat "Jõuluootuses"
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Harju: Alavere jõululaat "Jõuluootuses"
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/alavere-joululaat-jouluootuses/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Sandla Sügislaat
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Saare: Sandla Sügislaat
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/sandla-sugislaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-22.Paldiski novembrikuu laat
-DTSTART:20261122
-DTEND:20261123
-SUMMARY:Harju: Paldiski novembrikuu laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/paldiski-novembrikuu-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-23.Balta jõuluturg
-DTSTART:20261123
-DTEND:20261124
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-24.Balta jõuluturg
-DTSTART:20261124
-DTEND:20261125
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-25.Balta jõuluturg
-DTSTART:20261125
-DTEND:20261126
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-26.Balta jõuluturg
-DTSTART:20261126
-DTEND:20261127
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-26.Tabasalu Taluturg
-DTSTART:20261126
-DTEND:20261127
-SUMMARY:Harju: Tabasalu Taluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/tabasalu-taluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-27.Otepää OTT
-DTSTART:20261127
-DTEND:20261128
-SUMMARY:Valga: Otepää OTT
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/otepaa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-27.Balta jõuluturg
-DTSTART:20261127
-DTEND:20261128
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-27.Oru OTT
-DTSTART:20261127
-DTEND:20261128
-SUMMARY:Lääne: Oru OTT
-LOCATION:Läänemaa, Estonia
-URL:https://laadakalender.ee/oru-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-27.Vabatahtlike mess
-DTSTART:20261127
-DTEND:20261128
-SUMMARY:Harju: Vabatahtlike mess
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/vabatahtlike-mess/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-27.Lasnamäe A1000 Marketi tänavaturg-laat
-DTSTART:20261127
-DTEND:20261128
-SUMMARY:Harju: Lasnamäe A1000 Marketi tänavaturg-laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/lasnamae-tanavaturg-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Andresepäeva laat
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Harju: Andresepäeva laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/andresepaeva-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Balta jõuluturg
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Abja-Paluoja jõuluootuse laat
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Viljandi: Abja-Paluoja jõuluootuse laat
-LOCATION:Viljandimaa, Estonia
-URL:https://laadakalender.ee/abja-paluoja-jouluootuse-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Turba OTT
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Harju: Turba OTT
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/turba-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Vatla Mõisa Täika
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Pärnu: Vatla Mõisa Täika
-LOCATION:Pärnumaa, Estonia
-URL:https://laadakalender.ee/vatla-moisa-taika/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Haiba jõulu alguse laat
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Harju: Haiba jõulu alguse laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/haiba-joulu-alguse-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Lasnamäe A1000 Marketi tänavaturg-laat
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Harju: Lasnamäe A1000 Marketi tänavaturg-laat
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/lasnamae-tanavaturg-laat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-28.Valga advendilaat
-DTSTART:20261128
-DTEND:20261129
-SUMMARY:Valga: Valga advendilaat
-LOCATION:Valgamaa, Estonia
-URL:https://laadakalender.ee/valga-advendilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Pirita Jõulumaa – Pirita kose pargis
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Harju: Pirita Jõulumaa – Pirita kose pargis
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/pirita-joulumaa-pirita-kose-park/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Balta jõuluturg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Wittensteini jõulukingituste ja -maitsete turg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Järva: Wittensteini jõulukingituste ja -maitsete turg
-LOCATION:Järvamaa, Estonia
-URL:https://laadakalender.ee/wittensteini-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Kääpa OTT
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Jõgeva: Kääpa OTT
-LOCATION:Jõgevamaa, Estonia
-URL:https://laadakalender.ee/kaapa-ott/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Aste Heategevuslik Päkapikuturg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Saare: Aste Heategevuslik Päkapikuturg
-LOCATION:Saaremaa, Estonia
-URL:https://laadakalender.ee/aste-heategevuslik-pakapikuturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Mõisaküla väike jõuluturg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Viljandi: Mõisaküla väike jõuluturg
-LOCATION:Viljandimaa, Estonia
-URL:https://laadakalender.ee/moisakula-vaike-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Viimsi Artiumi jõuluturg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Harju: Viimsi Artiumi jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/viimsi-artiumi-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Tabivere jõululaat
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Tartu: Tabivere jõululaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/tabivere-joululaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Lähte advendilaat
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Tartu: Lähte advendilaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/lahte-advendilaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-29.Kinomaja Plaaditurg
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Harju: Kinomaja Plaaditurg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/kinomaja-plaaditurg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-11-30.Balta jõuluturg
-DTSTART:20261130
-DTEND:20261201
-SUMMARY:Harju: Balta jõuluturg
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/balta-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
 UID:2026-12-01.Väätsa jõuluturg
 DTSTART:20261201
 DTEND:20261202
@@ -1470,6 +327,15 @@ URL:https://laadakalender.ee/leisi-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-05.Narva jõululaat
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-06.Suur Tondiraba Jõululaat
 DTSTART:20261206
 DTEND:20261207
@@ -1623,6 +489,15 @@ URL:https://laadakalender.ee/kallaste-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-06.Narva jõululaat
+DTSTART:20261206
+DTEND:20261207
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-08.Tori jõulu ööturg
 DTSTART:20261208
 DTEND:20261209
@@ -1632,12 +507,30 @@ URL:https://laadakalender.ee/tori-joulu-ooturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-08.Narva laat
+DTSTART:20261208
+DTEND:20261209
+SUMMARY:Ida-Viru: Narva laat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-laat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-09.Pae Keskuse detsembri laat
 DTSTART:20261209
 DTEND:20261210
 SUMMARY:Harju: Pae Keskuse detsembri laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/pae-keskuse-detsembri-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-09.Narva laat
+DTSTART:20261209
+DTEND:20261210
+SUMMARY:Ida-Viru: Narva laat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-laat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1656,6 +549,15 @@ DTEND:20261211
 SUMMARY:Harju: Pae Keskuse detsembri laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/pae-keskuse-detsembri-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-10.Narva laat
+DTSTART:20261210
+DTEND:20261211
+SUMMARY:Ida-Viru: Narva laat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-laat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2037,6 +939,24 @@ URL:https://laadakalender.ee/vembu-tembu-joulumaa-laat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Koonga jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Pärnu: Koonga jõululaat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/koonga-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Narva jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-13.Pirita Jõulumaa – Merivälja pargis
 DTSTART:20261213
 DTEND:20261214
@@ -2196,6 +1116,33 @@ DTEND:20261214
 SUMMARY:Harju: Vembu-Tembu jõulumaa laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/vembu-tembu-joulumaa-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Oru jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Harju: Oru jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/oru-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Maarja-Magdaleena jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Tartu: Maarja-Magdaleena jõululaat
+LOCATION:Tartumaa, Estonia
+URL:https://laadakalender.ee/maarja-magdaleena-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Narva jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2694,6 +1641,15 @@ URL:https://laadakalender.ee/otepaa-talveturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-19.Narva jõululaat
+DTSTART:20261219
+DTEND:20261220
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-20.Pirita Jõulumaa – Pirita Kloostris
 DTSTART:20261220
 DTEND:20261221
@@ -2799,6 +1755,24 @@ DTEND:20261221
 SUMMARY:Harju: Vembu-Tembu jõulumaa laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/vembu-tembu-joulumaa-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-20.Virtsu jõululaat
+DTSTART:20261220
+DTEND:20261221
+SUMMARY:Lääne: Virtsu jõululaat
+LOCATION:Läänemaa, Estonia
+URL:https://laadakalender.ee/virtsu-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-20.Narva jõululaat
+DTSTART:20261220
+DTEND:20261221
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2937,12 +1911,30 @@ URL:https://laadakalender.ee/jarve-keskuse-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-23.Narva jõululaat
+DTSTART:20261223
+DTEND:20261224
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-23.Ambla jõululaat
 DTSTART:20261223
 DTEND:20261224
 SUMMARY:Järva: Ambla jõululaat
 LOCATION:Järvamaa, Estonia
 URL:https://laadakalender.ee/ambla-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-24.Narva jõululaat
+DTSTART:20261224
+DTEND:20261225
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2955,12 +1947,39 @@ URL:https://laadakalender.ee/otepaa-ott/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-25.Narva jõululaat
+DTSTART:20261225
+DTEND:20261226
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-26.Narva jõululaat
+DTSTART:20261226
+DTEND:20261227
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-27.Kääpa OTT
 DTSTART:20261227
 DTEND:20261228
 SUMMARY:Jõgeva: Kääpa OTT
 LOCATION:Jõgevamaa, Estonia
 URL:https://laadakalender.ee/kaapa-ott/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-27.Narva jõululaat
+DTSTART:20261227
+DTEND:20261228
+SUMMARY:Ida-Viru: Narva jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -3474,6 +2493,42 @@ DTEND:20270530
 SUMMARY:Hiiu: Tuulekala Festival
 LOCATION:Hiiumaa, Estonia
 URL:https://laadakalender.ee/tuulekala-festival/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-06-11.Pärnu Grillfest - Hea Toidu Festival
+DTSTART:20270611
+DTEND:20270612
+SUMMARY:Pärnu: Pärnu Grillfest - Hea Toidu Festival
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/hea-toidu-festival-grillfest/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-06-11.Hea Toidu Laat
+DTSTART:20270611
+DTEND:20270612
+SUMMARY:Pärnu: Hea Toidu Laat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/hea-toidu-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-06-12.Pärnu Grillfest - Hea Toidu Festival
+DTSTART:20270612
+DTEND:20270613
+SUMMARY:Pärnu: Pärnu Grillfest - Hea Toidu Festival
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/hea-toidu-festival-grillfest/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-06-12.Hea Toidu Laat
+DTSTART:20270612
+DTEND:20270613
+SUMMARY:Pärnu: Hea Toidu Laat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/hea-toidu-laat/
 END:VEVENT
 
 END:VCALENDAR
