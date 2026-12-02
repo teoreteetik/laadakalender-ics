@@ -336,6 +336,15 @@ URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-05.Kiisa jõuluturg
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Harju: Kiisa jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/kiisa-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-06.Suur Tondiraba Jõululaat
 DTSTART:20261206
 DTEND:20261207
@@ -498,6 +507,15 @@ URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-06.Metsanurme jõululaat
+DTSTART:20261206
+DTEND:20261207
+SUMMARY:Harju: Metsanurme jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/metsanurme-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-08.Tori jõulu ööturg
 DTSTART:20261208
 DTEND:20261209
@@ -516,6 +534,24 @@ URL:https://laadakalender.ee/narva-laat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-08.Meistritemaja jõululaat
+DTSTART:20261208
+DTEND:20261209
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-08.Metsaveere jõululaat
+DTSTART:20261208
+DTEND:20261209
+SUMMARY:Rapla: Metsaveere jõululaat
+LOCATION:Raplamaa, Estonia
+URL:https://laadakalender.ee/metsaveere-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-09.Pae Keskuse detsembri laat
 DTSTART:20261209
 DTEND:20261210
@@ -531,6 +567,15 @@ DTEND:20261210
 SUMMARY:Ida-Viru: Narva laat
 LOCATION:Ida-Virumaa, Estonia
 URL:https://laadakalender.ee/narva-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-09.Meistritemaja jõululaat
+DTSTART:20261209
+DTEND:20261210
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -558,6 +603,15 @@ DTEND:20261211
 SUMMARY:Ida-Viru: Narva laat
 LOCATION:Ida-Virumaa, Estonia
 URL:https://laadakalender.ee/narva-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-10.Meistritemaja jõululaat
+DTSTART:20261210
+DTEND:20261211
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -657,6 +711,15 @@ DTEND:20261212
 SUMMARY:Pärnu: Are Suur Jõululaat
 LOCATION:Pärnumaa, Estonia
 URL:https://laadakalender.ee/are-suur-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-11.Meistritemaja jõululaat
+DTSTART:20261211
+DTEND:20261212
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -957,6 +1020,24 @@ URL:https://laadakalender.ee/narva-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Meistritemaja jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Saku jõulutelk ja laat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Saku jõulutelk ja laat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/saku-joulutelk/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-13.Pirita Jõulumaa – Merivälja pargis
 DTSTART:20261213
 DTEND:20261214
@@ -1143,6 +1224,33 @@ DTEND:20261214
 SUMMARY:Ida-Viru: Narva jõululaat
 LOCATION:Ida-Virumaa, Estonia
 URL:https://laadakalender.ee/narva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Meistritemaja jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Jõgeva: Meistritemaja jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/meistritemaja-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Põltsamaa lossi jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Jõgeva: Põltsamaa lossi jõululaat
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/poltsamaa-lossi-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Kiviõli jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Ida-Viru: Kiviõli jõululaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/joululaat-kiviolis/
 END:VEVENT
 
 BEGIN:VEVENT
