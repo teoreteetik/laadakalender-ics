@@ -408,15 +408,6 @@ URL:https://laadakalender.ee/mustamae-keskuse-joulukingituste-laat/
 END:VEVENT
 
 BEGIN:VEVENT
-UID:2026-12-06.Varbola jõululaat
-DTSTART:20261206
-DTEND:20261207
-SUMMARY:Rapla: Varbola jõululaat
-LOCATION:Raplamaa, Estonia
-URL:https://laadakalender.ee/varbola-joululaat/
-END:VEVENT
-
-BEGIN:VEVENT
 UID:2026-12-06.Advendilaat
 DTSTART:20261206
 DTEND:20261207
