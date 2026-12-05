@@ -345,6 +345,15 @@ URL:https://laadakalender.ee/kiisa-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-05.Artiuse jõuluturg
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-06.Suur Tondiraba Jõululaat
 DTSTART:20261206
 DTEND:20261207
@@ -504,6 +513,15 @@ DTEND:20261207
 SUMMARY:Harju: Metsanurme jõululaat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/metsanurme-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-06.Artiuse jõuluturg
+DTSTART:20261206
+DTEND:20261207
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1056,6 +1074,15 @@ URL:https://laadakalender.ee/martna-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Artiuse jõuluturg
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-13.Pirita Jõulumaa – Merivälja pargis
 DTSTART:20261213
 DTEND:20261214
@@ -1278,6 +1305,15 @@ DTEND:20261214
 SUMMARY:Rapla: Kabala jõululaat
 LOCATION:Raplamaa, Estonia
 URL:https://laadakalender.ee/kabala-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Artiuse jõuluturg
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1839,6 +1875,15 @@ URL:https://laadakalender.ee/muhu-ott/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-19.Artiuse jõuluturg
+DTSTART:20261219
+DTEND:20261220
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-20.Pirita Jõulumaa – Pirita Kloostris
 DTSTART:20261220
 DTEND:20261221
@@ -1971,6 +2016,15 @@ DTEND:20261221
 SUMMARY:Pärnu: Kaubamajaka jõululaat
 LOCATION:Pärnumaa, Estonia
 URL:https://laadakalender.ee/kaubamajaka-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-20.Artiuse jõuluturg
+DTSTART:20261220
+DTEND:20261221
+SUMMARY:Harju: Artiuse jõuluturg
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
