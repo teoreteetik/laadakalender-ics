@@ -597,6 +597,15 @@ URL:https://laadakalender.ee/meistritemaja-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-09.AVARA jõululaat
+DTSTART:20261209
+DTEND:20261210
+SUMMARY:Harju: AVARA jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/avara-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-10.Auriga detsembri turg
 DTSTART:20261210
 DTEND:20261211
@@ -630,6 +639,15 @@ DTEND:20261211
 SUMMARY:Jõgeva: Meistritemaja jõululaat
 LOCATION:Jõgevamaa, Estonia
 URL:https://laadakalender.ee/meistritemaja-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-10.AVARA jõululaat
+DTSTART:20261210
+DTEND:20261211
+SUMMARY:Harju: AVARA jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/avara-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1107,6 +1125,33 @@ DTEND:20261213
 SUMMARY:Harju: Waldorfkool Läte advendilaat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/waldorfkool-late-advendilaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Loksa jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Loksa jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/loksa-linna-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Võsu jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Lääne-Viru: Võsu jõululaat
+LOCATION:Lääne-Virumaa, Estonia
+URL:https://laadakalender.ee/vosu-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Pärnamäe Keskuse jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Pärnamäe Keskuse jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/parnamae-keskuse-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1920,6 +1965,15 @@ URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-19.Nõo jõululaat
+DTSTART:20261219
+DTEND:20261220
+SUMMARY:Tartu: Nõo jõululaat
+LOCATION:Tartumaa, Estonia
+URL:https://laadakalender.ee/noo-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-20.Pirita Jõulumaa – Pirita Kloostris
 DTSTART:20261220
 DTEND:20261221
@@ -2511,6 +2565,15 @@ DTEND:20270215
 SUMMARY:Harju: Turismimess Tourest 2027
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/turismimess-tourest/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-02-14.Eesti Pulmamess
+DTSTART:20270214
+DTEND:20270215
+SUMMARY:Harju: Eesti Pulmamess
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/eesti-pulmamess/
 END:VEVENT
 
 BEGIN:VEVENT
