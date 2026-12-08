@@ -741,6 +741,15 @@ URL:https://laadakalender.ee/meistritemaja-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Mustamäe jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Mustamäe jõululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/mustamae-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-12.Tartu jõululaat
 DTSTART:20261212
 DTEND:20261213
@@ -1083,6 +1092,24 @@ URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Lüllemäe jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Valga: Lüllemäe jõululaat
+LOCATION:Valgamaa, Estonia
+URL:https://laadakalender.ee/lullemae-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-12.Waldorfkool Läte advendilaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Harju: Waldorfkool Läte advendilaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/waldorfkool-late-advendilaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-13.Pirita Jõulumaa – Merivälja pargis
 DTSTART:20261213
 DTEND:20261214
@@ -1314,6 +1341,15 @@ DTEND:20261214
 SUMMARY:Harju: Artiuse jõuluturg
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/artiuse-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Tõstamaa jõululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Pärnu: Tõstamaa jõululaat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/tostamaa-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2025,6 +2061,15 @@ DTEND:20261221
 SUMMARY:Harju: Artiuse jõuluturg
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/artiuse-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-20.Tapa jõululaat
+DTSTART:20261220
+DTEND:20261221
+SUMMARY:Lääne-Viru: Tapa jõululaat
+LOCATION:Lääne-Virumaa, Estonia
+URL:https://laadakalender.ee/tapa-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
