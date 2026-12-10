@@ -1695,6 +1695,15 @@ URL:https://laadakalender.ee/jouluturg-valga-valka-kaksiklinna-keskuses/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-18.Narva Coop laat
+DTSTART:20261218
+DTEND:20261219
+SUMMARY:Ida-Viru: Narva Coop laat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-coop-laat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-19.Jõululaat "Jõulusäras Olustvere"
 DTSTART:20261219
 DTEND:20261220
@@ -1773,15 +1782,6 @@ DTEND:20261220
 SUMMARY:Harju: Lasnamäe Centrumi jõuluturg
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/lasnamae-centrumi-jouluturg/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2026-12-19.Kallaste Jõulumaagia laat
-DTSTART:20261219
-DTEND:20261220
-SUMMARY:Tartu: Kallaste Jõulumaagia laat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/kallaste-joulumaagia-laat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1965,12 +1965,12 @@ URL:https://laadakalender.ee/artiuse-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
-UID:2026-12-19.Nõo jõululaat
+UID:2026-12-19.Narva Coop laat
 DTSTART:20261219
 DTEND:20261220
-SUMMARY:Tartu: Nõo jõululaat
-LOCATION:Tartumaa, Estonia
-URL:https://laadakalender.ee/noo-joululaat/
+SUMMARY:Ida-Viru: Narva Coop laat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/narva-coop-laat/
 END:VEVENT
 
 BEGIN:VEVENT
