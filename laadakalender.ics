@@ -2253,6 +2253,15 @@ URL:https://laadakalender.ee/kaubamajaka-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-22.Kuremaa lossi jõuluturg
+DTSTART:20261222
+DTEND:20261223
+SUMMARY:Jõgeva: Kuremaa lossi jõuluturg
+LOCATION:Jõgevamaa, Estonia
+URL:https://laadakalender.ee/kuremaa-lossi-jouluturg/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-23.Auriga jõuluturg
 DTSTART:20261223
 DTEND:20261224
