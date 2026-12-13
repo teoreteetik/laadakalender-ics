@@ -1155,6 +1155,15 @@ URL:https://laadakalender.ee/parnamae-keskuse-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-12.Tori hobusekasvanduse jõululaat
+DTSTART:20261212
+DTEND:20261213
+SUMMARY:Pärnu: Tori hobusekasvanduse jõululaat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/tori-hobusekasvanduse-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-13.Pirita Jõulumaa – Merivälja pargis
 DTSTART:20261213
 DTEND:20261214
@@ -1398,6 +1407,24 @@ URL:https://laadakalender.ee/tostamaa-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-13.Panga jōululaat
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Lääne: Panga jōululaat
+LOCATION:Läänemaa, Estonia
+URL:https://laadakalender.ee/panga-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-13.Elva jõuluturg
+DTSTART:20261213
+DTEND:20261214
+SUMMARY:Tartu: Elva jõuluturg
+LOCATION:Tartumaa, Estonia
+URL:https://laadakalender.ee/elva-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-14.Nurga keskuse detsembri laat
 DTSTART:20261214
 DTEND:20261215
@@ -1422,6 +1449,15 @@ DTEND:20261216
 SUMMARY:Harju: Nurga keskuse detsembri laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/nurga-keskuse-detsembri-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-15.VOCO jõululaat
+DTSTART:20261215
+DTEND:20261216
+SUMMARY:Tartu: VOCO jõululaat
+LOCATION:Tartumaa, Estonia
+URL:https://laadakalender.ee/voco-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2487,6 +2523,24 @@ URL:https://laadakalender.ee/kaapa-ott/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-01-13.Mustakivi keskuse laat
+DTSTART:20270113
+DTEND:20270114
+SUMMARY:Harju: Mustakivi keskuse laat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/mustakivi-keskuse-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-01-14.Mustakivi keskuse laat
+DTSTART:20270114
+DTEND:20270115
+SUMMARY:Harju: Mustakivi keskuse laat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/mustakivi-keskuse-laat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-01-17.Kääpa OTT
 DTSTART:20270117
 DTEND:20270118
@@ -2853,6 +2907,15 @@ DTEND:20270503
 SUMMARY:Harju: Turvamess MINU KINDLUS
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/turvamess/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-05-15.Kuressaare Lions klubi suur kevadlaat
+DTSTART:20270515
+DTEND:20270516
+SUMMARY:Saare: Kuressaare Lions klubi suur kevadlaat
+LOCATION:Saaremaa, Estonia
+URL:https://laadakalender.ee/kuressaare-lions-klubi-suur-kevadlaat/
 END:VEVENT
 
 BEGIN:VEVENT
