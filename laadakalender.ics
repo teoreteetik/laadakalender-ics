@@ -2010,6 +2010,15 @@ URL:https://laadakalender.ee/narva-coop-laat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-19.Elva jõulu OTT
+DTSTART:20261219
+DTEND:20261220
+SUMMARY:Tartu: Elva jõulu OTT
+LOCATION:Tartumaa, Estonia
+URL:https://laadakalender.ee/elva-joulu-ott/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2026-12-20.Pirita Jõulumaa – Pirita Kloostris
 DTSTART:20261220
 DTEND:20261221
@@ -2160,6 +2169,15 @@ DTEND:20261221
 SUMMARY:Lääne-Viru: Tapa jõululaat
 LOCATION:Lääne-Virumaa, Estonia
 URL:https://laadakalender.ee/tapa-joululaat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2026-12-20.Paldiski jōululaat
+DTSTART:20261220
+DTEND:20261221
+SUMMARY:Harju: Paldiski jōululaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/paldiski-joululaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2514,12 +2532,30 @@ URL:https://laadakalender.ee/balta-jouluturg/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-01-09.Mustamäe Keskuse talvetoodete laat
+DTSTART:20270109
+DTEND:20270110
+SUMMARY:Harju: Mustamäe Keskuse talvetoodete laat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/mustamae-keskuse-talvetoodete-laat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-01-10.Kääpa OTT
 DTSTART:20270110
 DTEND:20270111
 SUMMARY:Jõgeva: Kääpa OTT
 LOCATION:Jõgevamaa, Estonia
 URL:https://laadakalender.ee/kaapa-ott/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-01-10.Mustamäe Keskuse talvetoodete laat
+DTSTART:20270110
+DTEND:20270111
+SUMMARY:Harju: Mustamäe Keskuse talvetoodete laat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/mustamae-keskuse-talvetoodete-laat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2541,12 +2577,30 @@ URL:https://laadakalender.ee/mustakivi-keskuse-laat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-01-16.Keila Keskuse Talvelaat
+DTSTART:20270116
+DTEND:20270117
+SUMMARY:Harju: Keila Keskuse Talvelaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/keila-keskuse-talvelaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-01-17.Kääpa OTT
 DTSTART:20270117
 DTEND:20270118
 SUMMARY:Jõgeva: Kääpa OTT
 LOCATION:Jõgevamaa, Estonia
 URL:https://laadakalender.ee/kaapa-ott/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-01-17.Keila Keskuse Talvelaat
+DTSTART:20270117
+DTEND:20270118
+SUMMARY:Harju: Keila Keskuse Talvelaat
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/keila-keskuse-talvelaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2955,12 +3009,30 @@ URL:https://laadakalender.ee/janeda-aia-ja-lillepaevad/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-05-28.Tallinn Craft Beer Weekend
+DTSTART:20270528
+DTEND:20270529
+SUMMARY:Harju: Tallinn Craft Beer Weekend
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/tallinn-craft-beer-weekend/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-05-29.Tuulekala Festival
 DTSTART:20270529
 DTEND:20270530
 SUMMARY:Hiiu: Tuulekala Festival
 LOCATION:Hiiumaa, Estonia
 URL:https://laadakalender.ee/tuulekala-festival/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-05-29.Tallinn Craft Beer Weekend
+DTSTART:20270529
+DTEND:20270530
+SUMMARY:Harju: Tallinn Craft Beer Weekend
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/tallinn-craft-beer-weekend/
 END:VEVENT
 
 BEGIN:VEVENT
