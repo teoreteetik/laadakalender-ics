@@ -2460,6 +2460,15 @@ URL:https://laadakalender.ee/lasnamae-centrumi-aastavahetuse-laat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2026-12-30.Muusikatalli Aastalõpulaat
+DTSTART:20261230
+DTEND:20261231
+SUMMARY:Pärnu: Muusikatalli Aastalõpulaat
+LOCATION:Pärnumaa, Estonia
+URL:https://laadakalender.ee/valgeranna-muusikatalli-aastalopulaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-01-01.Balta jõuluturg
 DTSTART:20270101
 DTEND:20270102
@@ -2556,6 +2565,15 @@ DTEND:20270111
 SUMMARY:Harju: Mustamäe Keskuse talvetoodete laat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/mustamae-keskuse-talvetoodete-laat/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-01-10.Kiviõli uusaastalaat
+DTSTART:20270110
+DTEND:20270111
+SUMMARY:Ida-Viru: Kiviõli uusaastalaat
+LOCATION:Ida-Virumaa, Estonia
+URL:https://laadakalender.ee/kivioli-uusaastalaat/
 END:VEVENT
 
 BEGIN:VEVENT
@@ -2946,6 +2964,15 @@ URL:https://laadakalender.ee/turvamess/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-05-01.Märjamaa kevadlaat
+DTSTART:20270501
+DTEND:20270502
+SUMMARY:Rapla: Märjamaa kevadlaat
+LOCATION:Raplamaa, Estonia
+URL:https://laadakalender.ee/marjamaa-kevadlaat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-05-02.Vanamõisa Kevadlaat
 DTSTART:20270502
 DTEND:20270503
@@ -3033,6 +3060,24 @@ DTEND:20270530
 SUMMARY:Harju: Tallinn Craft Beer Weekend
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/tallinn-craft-beer-weekend/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-05-29.Mudelisminäitus Minimaailm
+DTSTART:20270529
+DTEND:20270530
+SUMMARY:Harju: Mudelisminäitus Minimaailm
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/minimaailm/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:2027-05-30.Mudelisminäitus Minimaailm
+DTSTART:20270530
+DTEND:20270531
+SUMMARY:Harju: Mudelisminäitus Minimaailm
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/minimaailm/
 END:VEVENT
 
 BEGIN:VEVENT
