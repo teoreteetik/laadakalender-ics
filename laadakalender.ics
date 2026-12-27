@@ -2937,6 +2937,15 @@ URL:https://laadakalender.ee/kaapa-ott/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-04-29.Turvamess MINU KINDLUS
+DTSTART:20270429
+DTEND:20270430
+SUMMARY:Harju: Turvamess MINU KINDLUS
+LOCATION:Harjumaa, Estonia
+URL:https://laadakalender.ee/turvamess/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-04-30.Turvamess MINU KINDLUS
 DTSTART:20270430
 DTEND:20270501
@@ -2979,15 +2988,6 @@ DTEND:20270503
 SUMMARY:Harju: Vanamõisa Kevadlaat
 LOCATION:Harjumaa, Estonia
 URL:https://laadakalender.ee/suur-vanamoisa-kevadlaat/
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2027-05-02.Turvamess MINU KINDLUS
-DTSTART:20270502
-DTEND:20270503
-SUMMARY:Harju: Turvamess MINU KINDLUS
-LOCATION:Harjumaa, Estonia
-URL:https://laadakalender.ee/turvamess/
 END:VEVENT
 
 BEGIN:VEVENT
