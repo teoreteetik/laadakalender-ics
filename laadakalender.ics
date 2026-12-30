@@ -246,6 +246,15 @@ URL:https://laadakalender.ee/pohja-tallinna-vastlalaat/
 END:VEVENT
 
 BEGIN:VEVENT
+UID:2027-02-06.Karksi-Nuia vastlakuu laat
+DTSTART:20270206
+DTEND:20270207
+SUMMARY:Viljandi: Karksi-Nuia vastlakuu laat
+LOCATION:Viljandimaa, Estonia
+URL:https://laadakalender.ee/karksi-nuia-vastlakuu-laat/
+END:VEVENT
+
+BEGIN:VEVENT
 UID:2027-02-07.Kääpa OTT
 DTSTART:20270207
 DTEND:20270208
